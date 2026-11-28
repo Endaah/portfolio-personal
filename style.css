@@ -1,0 +1,25 @@
+:root {
+    /* Escala de Neutros / Superficies */
+    --color-bg: #F6F0FF;
+    --color-surface: #...;
+    --color-text-main: black;
+    --color-text-muted: darkgrey;
+    --color-border: #5200FF;
+    /* Identidad y Acentos */
+    --color-primary: #9548FF;
+    --color-primary-hover: #AB76FF;
+    --color-secondary: #474EFF;
+    --color-accent: #FF5736;
+    --color-accent-hover: #FF944E;
+    /* Tipografías */
+    --font-body: '...', sans-serif;
+    --font-heading: '...', serif;
+}
+
+body {
+    background-color: var(--color-bg);
+}
+
+header {
+    padding-top: 5svh;
+}
