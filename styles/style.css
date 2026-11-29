@@ -17,10 +17,6 @@
     --font-heading: '...', serif;
 }
 
-.border-light {
-    border: 5px solid var(--color-accent);
-}
-
 body {
     background-color: var(--color-bg);
 }
@@ -29,23 +25,36 @@ header {
     padding-top: 5svh;
 }
 
+h1 {
+    font-weight: bold;
+}
+
+section:nth-child(even) {
+    border: 5px solid var(--color-secondary);
+    border-radius: 15px;
+    background-color: var(--color-primary);
+    box-shadow: 0 0 20px 5px var(--color-primary);
+}
+
+.border-light {
+    border: 5px solid var(--color-accent);
+}
+
 #introWrapper {
     background-color: var(--color-primary);
     margin-top: 18svh;
     padding-left: 20vw;
-}
-
-#introWrapper p, h1 {
-    color: var(--color-text-light);
+    & p, h1 {
+        color: var(--color-text-light);
+    }
 }
 
 #pSaludo {
     margin-bottom: -10px;
-}
-
-#pSaludo + h1 + p {
-    text-align: center;
-    margin-left: -5vw;
+    & + h1 + p {
+        text-align: center;
+        margin-left: -5vw;
+    }
 }
 
 #fotoperfil {
