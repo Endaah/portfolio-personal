@@ -13,12 +13,20 @@
     --color-secondary: #494d7e;
     --color-accent: #f2d3ab;
     /* Tipografías */
-    --font-body: '...', sans-serif;
-    --font-heading: '...', serif;
+    --font-body: 'Oxanium', sans-serif;
+    --font-heading: 'Cantata One', serif;
 }
 
 body {
     background-color: var(--color-bg);
+}
+
+p {
+    font-family: var(--font-body);
+}
+
+h1, h2, h4 {
+    font-family: var(--font-heading);
 }
 
 header {
@@ -30,10 +38,12 @@ h1 {
 }
 
 section:nth-child(even) {
-    border: 5px solid var(--color-secondary);
     border-radius: 15px;
     background-color: var(--color-primary);
-    box-shadow: 0 0 20px 5px var(--color-primary);
+    box-shadow: 0 0 15px 30px var(--color-primary);
+    & p, h2, h4 {
+        color: var(--color-text-light);
+    }
 }
 
 .border-light {
@@ -47,10 +57,13 @@ section:nth-child(even) {
     & p, h1 {
         color: var(--color-text-light);
     }
+    & h1 {
+        text-shadow: 0px 0px 10px var(--color-accent);
+    }
 }
 
 #pSaludo {
-    margin-bottom: -10px;
+    margin-bottom: 0px;
     & + h1 + p {
         text-align: center;
         margin-left: -5vw;
@@ -66,4 +79,10 @@ section:nth-child(even) {
         aspect-ratio: 1/1.5;
         box-shadow: 5px 5px 15px 5px;
     }
+}
+
+#comosoy article:nth-child(even) {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
 }
