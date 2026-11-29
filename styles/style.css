@@ -1,0 +1,60 @@
+:root {
+    /* Escala de Neutros / Superficies */
+    --color-bg: #fbf5ef;
+    --color-text-light: var(--color-bg);
+    --color-border-light: var(--color-bg);
+    --color-surface: #272744;
+    --color-text-dark: var(--color-surface);
+    --color-border-dark: var(--color-text-dark);
+
+    /* Identidad y Acentos */
+    --color-primary: #8b6d9c;
+    --color-primary-hover: #c69fa5;
+    --color-secondary: #494d7e;
+    --color-accent: #f2d3ab;
+    /* Tipografías */
+    --font-body: '...', sans-serif;
+    --font-heading: '...', serif;
+}
+
+.border-light {
+    border: 5px solid var(--color-accent);
+}
+
+body {
+    background-color: var(--color-bg);
+}
+
+header {
+    padding-top: 5svh;
+}
+
+#introWrapper {
+    background-color: var(--color-primary);
+    margin-top: 18svh;
+    padding-left: 20vw;
+}
+
+#introWrapper p, h1 {
+    color: var(--color-text-light);
+}
+
+#pSaludo {
+    margin-bottom: -10px;
+}
+
+#pSaludo + h1 + p {
+    text-align: center;
+    margin-left: -5vw;
+}
+
+#fotoperfil {
+    float: right;
+    margin-left: 15px;
+    padding-right: 20vw;
+    & img {
+        width: 20vw;
+        aspect-ratio: 1/1.5;
+        box-shadow: 5px 5px 15px 5px;
+    }
+}
