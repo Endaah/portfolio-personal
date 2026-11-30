@@ -19,7 +19,7 @@
 
 body {
     background-color: var(--color-bg);
-    width: 100%;
+    width: 100vw;
 }
 
 p {
@@ -36,6 +36,11 @@ header {
 
 h1 {
     font-weight: bold;
+}
+
+figcaption {
+    font-weight: bold;
+    text-shadow: 0 0 2px var(--color-bg);
 }
 
 section:nth-child(even) {
