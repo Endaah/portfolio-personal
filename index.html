@@ -36,7 +36,8 @@
         <section id="quiensoy" class="pb-5 mt-5">
             <div class="d-flex flex-column align-items-center sectionintro">
                 <h2>Quién soy</h2>
-                <p>Soy un desarrollador junior autodidacta y dedicado, con un amplio abanico de habilidades técnicas y ganas
+                <p>Soy un desarrollador junior autodidacta y dedicado, con un amplio abanico de habilidades técnicas y
+                    ganas
                     de expandirlo aún más, buscando un puesto de desarrollador web junior.</p>
             </div>
             <hr>
@@ -69,7 +70,8 @@
             <div class="mt-4 d-flex flex-column align-items-center sectionintro">
                 <h2>Qué sé</h2>
                 <p>Tecnologías que he usado</p>
-            </div><hr>
+            </div>
+            <hr>
             <div class="row justify-content-center">
                 <div id="web"
                     class="row align-items-center justify-content-center border rounded border-2 col-xl-3 col-md-5 m-3">
@@ -83,12 +85,12 @@
                         <figcaption>CSS</figcaption>
                     </figure>
                     <figure class="container d-flex flex-column align-items-center col-sm-6">
-                        <img src="images/JS logo.png" alt="Javascript" width="auto" height="75"
-                            loading="lazy">
+                        <img src="images/JS logo.png" alt="Javascript" width="auto" height="75" loading="lazy">
                         <figcaption>Javascript</figcaption>
                     </figure>
                     <figure class="container d-flex flex-column align-items-center col-sm-6">
-                        <img src="images/Bootstrap logo.png" alt="Bootstrap" width="auto" height="50" loading="lazy" style="margin-bottom: 12px; margin-top: 12px;">
+                        <img src="images/Bootstrap logo.png" alt="Bootstrap" width="auto" height="50" loading="lazy"
+                            style="margin-bottom: 12px; margin-top: 12px;">
                         <figcaption>Bootstrap</figcaption>
                     </figure>
                 </div>
@@ -180,87 +182,88 @@
         <section id="quehehecho" class="mb-5 mt-5">
             <div class="mt-4 d-flex flex-column align-items-center sectionintro">
                 <h2>Qué he hecho</h2>
-                <p>Esta es una recopilación de mis proyectos. Los proyectos marcados como [Ejercicio de clase] están
-                    alojados en <a href="https://github.com/marcosgg37">mi GitHub de clase</a>, los marcados con
-                    [Proyecto personal] están en <a href="https://github.com/Endaah">mi GitHub personal</a></p>
+                <p>Esta es una recopilación de mis proyectos que, aunque simples, me han servido para practicar y
+                    aprender</p>
+                <p>Los proyectos marcados como <span style="color: red; text-shadow: 0 0 5px black;">[Ejercicio de clase]</span> están
+                    alojados en <a href="https://github.com/marcosgg37" style="color: cyan;">mi GitHub de clase</a>, los
+                    marcados con
+                    <span style="color: gold; text-shadow: 0 0 5px black;">[Proyecto personal]</span> están en <a href="https://github.com/Endaah" style="color: cyan;">mi GitHub
+                        personal</a></p>
             </div>
             <hr>
 
             <div id="carouselProjects" class="carousel slide" data-bs-ride="carousel">
+                <ol class="carousel-indicators">
+                    <li data-bs-target="#carouselProjects" data-bs-slide-to="0" class="active"></li>
+                    <li data-bs-target="#carouselProjects" data-bs-slide-to="1"></li>
+                    <li data-bs-target="#carouselProjects" data-bs-slide-to="2"></li>
+                    <li data-bs-target="#carouselProjects" data-bs-slide-to="3"></li>
+                    <li data-bs-target="#carouselProjects" data-bs-slide-to="4"></li>
+                </ol>
                 <div class="carousel-inner">
-                    <div class="carousel-item active">
+                    <div id="museosdublin" class="carousel-item active">
                         <a href="https://marcosgg37.github.io/proyecto-javascript-eval2/"
                             class="d-flex justify-content-center" target="_blank">
-                            <img src="images/mmm cable tasty.png" alt="Entregable sobre museos de Dublín" loading="lazy"
+                            <img src="images/museosdublin.webp" alt="Entregable sobre museos de Dublín" loading="lazy"
                                 class="d-block w-50">
                             <div class="carousel-caption d-none d-md-block">
-                                <p>[Ejercicio de clase]</p>
-                                <h4>Entrega de HTML, CSS y Javascript sobre museos de Dublín</h4>
+                                <p class="ejercicioclase"><span style="color: red;">[Ejercicio de clase]</span> <span style="color: chartreuse;">[HTML / CSS / Javascript]</span></p>
+                                <h4>Entrega sobre museos de Dublín</h4>
                             </div>
                         </a>
                     </div>
-                    <div class="carousel-item">
-                        <a href="https://github.com/marcosgg37/gimnasio"
-                            class="d-flex justify-content-center" target="_blank">
-                            <img src="images/distort yourself.png" alt="Ejercicio Java con herencia" loading="lazy"
+                    <div id="imageToText" class="carousel-item">
+                        <a href="https://github.com/Endaah/ASCII-from-image" class="d-flex justify-content-center"
+                            target="_blank">
+                            <img src="images/imageToASCII.webp" alt="Conversor de imagen a texto" loading="lazy"
                                 class="d-block w-50">
                             <div class="carousel-caption d-none d-md-block">
-                                <p>[Ejercicio de clase]</p>
-                                <p>Ejericio simple de Java con herencia sobre la gestión de un gimnasio</p>
+                                <p class="proyectopersonal"><span style="color: gold;">[Proyecto personal]</span> <span style="color: chartreuse;">[Java]</span></p>
+                                <h4>Conversor de imagen a texto ASCII con Java</h4>
                             </div>
                         </a>
                     </div>
-                    <div class="carousel-item">
-                        <a href="https://github.com/Endaah/ASCII-from-image"
-                            class="d-flex justify-content-center" target="_blank">
-                            <img src="images/ibuprofenHornet.jpg" alt="Conversor de imagen a texto" loading="lazy"
+                    <div id="snake" class="carousel-item">
+                        <a href="https://github.com/Endaah/snake-cmd" class="d-flex justify-content-center"
+                            target="_blank">
+                            <img src="images/snake.png" alt="Snake para terminal de windows" loading="lazy"
                                 class="d-block w-50">
                             <div class="carousel-caption d-none d-md-block">
-                                <p>[Proyecto personal]</p>
-                                <p>Conversor de imagen a texto ASCII</p>
+                                <p class="proyectopersonal"><span style="color: gold;">[Proyecto personal]</span> <span style="color: chartreuse;">[Java]</span></p>
+                                <h4>Snake jugable desde el terminal de Windows</h4>
                             </div>
                         </a>
                     </div>
                     <div class="carousel-item">
-                        <a href="https://github.com/Endaah/snake-cmd"
+                        <a id="d2helpers" href="https://endaah.github.io/d2-deepsight-helpers/"
                             class="d-flex justify-content-center" target="_blank">
-                            <img src="images/man.jpg" alt="Snake para terminal de windows" loading="lazy" class="d-block w-50">
-                            <div class="carousel-caption d-none d-md-block">
-                                <p>[Proyecto personal]</p>
-                                <p>Snake jugable desde el terminal de Windows</p>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="carousel-item">
-                        <a href="https://endaah.github.io/d2-deepsight-helpers/" class="d-flex justify-content-center" target="_blank">
-                            <img src="images/Still Soul.png" alt="Ayudantes para el cofre secreto de raids en Destiny 2"
+                            <img src="images/d2helpers.png" alt="Ayudantes para el cofre secreto de raids en Destiny 2"
                                 loading="lazy" class="d-block w-50">
                             <div class="carousel-caption d-none d-md-block">
-                                <p>[Proyecto personal]</p>
-                                <p>Colección de páginas de ayuda para cofres secretos de las incursiones de Destiny 2
-                                </p>
+                                <p class="proyectopersonal"><span style="color: gold;">[Proyecto personal]</span> <span style="color: chartreuse;">[HTML / CSS / Javascript]</span></p>
+                                <h4>Páginas de ayuda para cofres secretos de las incursiones de Destiny 2</h4>
                             </div>
                         </a>
                     </div>
-                    <div class="carousel-item">
+                    <div id="tfg" class="carousel-item">
                         <a href="https://github.com/Endaah/proyecto-daw-marcos-gonzalez"
                             class="d-flex justify-content-center" target="_blank">
-                            <img src="images/shit-yourself.png" alt="Proyecto final del grado superior" loading="lazy"
+                            <img src="images/tfgplaceholder.png" alt="Proyecto final del grado superior" loading="lazy"
                                 class="d-block w-50">
                             <div class="carousel-caption d-none d-md-block">
-                                <p>[Proyecto Final de Grado]</p>
-                                <h4>Página de recopilación de fuentes de información sobre videojuegos</h4>
+                                <p class="ejercicioclase"><span style="color: red;">[Proyecto Final de Grado]</span> <span style="color: chartreuse;">[Java / Springboot]</span></p>
+                                <h4>GameFeeds</h4>
                             </div>
                         </a>
                     </div>
                 </div>
-                <a class="carousel-control-prev" href="#carouselProjects" role="button" data-bs-slide="prev">
+                <a class="carousel-control-prev" style="padding-left: 5%;" href="#carouselProjects" role="button" data-bs-slide="prev">
                     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                    <span class="sr-only">Previous</span>
+                    <span class="sr-only">Anterior</span>
                 </a>
-                <a class="carousel-control-next" href="#carouselProjects" role="button" data-bs-slide="next">
+                <a class="carousel-control-next" style="padding-right: 5%;" href="#carouselProjects" role="button" data-bs-slide="next">
+                    <span class="sr-only">Siguiente</span>
                     <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                    <span class="sr-only">Next</span>
                 </a>
             </div>
         </section>
@@ -269,13 +272,22 @@
         <footer id="contacto" class="pt-5 mt-5">
             <div class="d-flex flex-column align-items-center sectionintro">
                 <h2>Contáctame</h2>
-                <p>¿Te ha llamado la atención algo de lo que has visto? Contáctame por los medios de abajo y pregúntame por
+                <p>¿Te ha llamado la atención algo de lo que has visto? Contáctame por los medios de abajo y pregúntame
+                    por
                     lo que sea:</p>
-            </div><hr>
-            <div id="email">
-                <h4>Email de contacto</h4>
-                <a
-                    href="mailto:marcosgg2002@proton.me?subject=[Contacto desde Portfolio]&body=Estoy%20interesado%20en%20tu%20portfolio,%20pongámonos%20en%20contacto">marcosgg2002@proton.me</a>
+            </div>
+            <hr>
+            <div class="row" style="padding-bottom: 35%; justify-content: space-evenly;">
+                <div id="email" class="col-4 d-flex flex-column align-items-center">
+                    <img src="images/ProtonMail logo.png" alt="ProtonMail" class="mt-3 mb-4" width="100">
+                    <h4>Email de contacto</h4>
+                    <a href="mailto:marcosgg2002@proton.me?subject=[Contacto desde Portfolio]&body=Estoy%20interesado%20en%20tu%20portfolio,%20pongámonos%20en%20contacto">marcosgg2002@proton.me</a>
+                </div>
+                <div id="github" class="col-4 d-flex flex-column align-items-center">
+                    <img src="images/GitHub logo.png" alt="GitHub" class="mt-3 mb-4" width="85">
+                    <h4>Cuenta de github</h4>
+                    <a href="https://github.com/Endaah">https://github.com/Endaah</a>
+                </div>
             </div>
         </footer>
 

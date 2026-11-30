@@ -19,6 +19,7 @@
 
 body {
     background-color: var(--color-bg);
+    width: 100%;
 }
 
 p {
@@ -40,7 +41,7 @@ h1 {
 section:nth-child(even) {
     border-radius: 15px;
     background-color: var(--color-primary);
-    box-shadow: 0 0 15px 30px var(--color-primary);
+    box-shadow: 0 0 20px 25px var(--color-primary);
     & p, h2, h4 {
         color: var(--color-text-light);
     }
@@ -85,4 +86,14 @@ section:nth-child(even) {
     display: flex;
     flex-direction: column;
     align-items: end;
+}
+
+.sectionintro p {
+    text-align: center;
+}
+
+.carousel-item {
+    & p, h4 {
+        text-shadow: 1px 1px 5px black, -1px -1px 5px black, 0 0 5px black;
+    }
 }
