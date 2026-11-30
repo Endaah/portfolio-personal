@@ -9,7 +9,7 @@
 
     /* Identidad y Acentos */
     --color-primary: #8b6d9c;
-    --color-primary-hover: #c69fa5;
+    --color-primary-hover: #BA97CF;
     --color-secondary: #494d7e;
     --color-accent: #f2d3ab;
     /* Tipografías */
@@ -81,7 +81,7 @@ section:nth-child(even) {
     margin-left: 15px;
     padding-right: 20vw;
     & img {
-        width: 20vw;
+        width: calc(150px + 10vw);
         aspect-ratio: 1/1.5;
         box-shadow: 5px 5px 15px 5px;
     }
@@ -101,4 +101,8 @@ section:nth-child(even) {
     & p, h4 {
         text-shadow: 1px 1px 5px black, -1px -1px 5px black, 0 0 5px black;
     }
+}
+
+#web, #backend, #dbs, #ooss {
+    background-color: var(--color-primary-hover);
 }
