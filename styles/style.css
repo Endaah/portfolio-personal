@@ -17,9 +17,17 @@
     --font-heading: 'Cantata One', serif;
 }
 
+html {
+    width: 100vw;
+}
+
 body {
     background-color: var(--color-bg);
-    width: 100vw;
+    width: 100%;
+}
+
+main {
+    align-self: center;
 }
 
 p {
